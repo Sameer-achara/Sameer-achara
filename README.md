@@ -118,17 +118,12 @@ Exploratory data analysis on the Kaggle IPL dataset — digs into team performan
 
 <div align="center">
 
+<img src="https://streak-stats.demolab.com?user=Sameer-achara&theme=react&hide_border=true&background=0D1117" alt="GitHub Streak" />
 
+<br/><br/>
 
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sameer-achara&theme=react-dark&hide_border=true" />
-
+<img src="https://ghchart.rshah.org/6BCB77/Sameer-achara" alt="Contribution Chart" width="100%" />
 </div>
-
----
-
-
 
 ---
 
