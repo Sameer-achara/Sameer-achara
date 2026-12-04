@@ -122,7 +122,7 @@ Exploratory data analysis on the Kaggle IPL dataset — digs into team performan
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/6BCB77/Sameer-achara" alt="Contribution Chart" width="100%" />
+<img src="https://raw.githubusercontent.com/Sameer-achara/Sameer-achara/output/github-snake-dark.svg" alt="Snake animation" width="100%" />
 </div>
 
 ---
